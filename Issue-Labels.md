@@ -1,4 +1,4 @@
-**Requirements Needed**: Exactly what to do is not completely clear
+**Requirements Needed**: Exactly what to do is not yet completely clear
 
 **Approved**: Project is ready for someone to start
 
